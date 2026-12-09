@@ -5,114 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About | Channon Risk Intelligence</title>
   <link rel="stylesheet" href="style.css">
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #f4f4f4;
-      color: #222;
-    }
-    header {
-      background-color: #000;
-      color: white;
-      padding: 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: flex-start;
-      flex-wrap: wrap;
-      gap: 1.5rem;
-      text-align: left;
-    }
-    .logo-left img {
-      height: 100px;
-      width: auto;
-    }
-    .site-title h1 {
-      margin: 0;
-      font-size: 2.5rem;
-    }
-    .site-title p {
-      margin: 0.3rem 0 0 0;
-      font-size: 1.1rem;
-    }
-    nav.main-nav {
-      background-color: #1f2937;
-      padding: 1rem;
-      text-align: center;
-    }
-    nav.main-nav ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      justify-content: center;
-      gap: 2rem;
-    }
-    nav.main-nav ul li a {
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    nav.main-nav ul li a:hover,
-    nav.main-nav ul li a.active {
-      text-decoration: underline;
-      color: #3b82f6;
-    }
-    section {
-      max-width: 800px;
-      margin: 2rem auto;
-      background-color: #ffffff;
-      padding: 2rem;
-      border-radius: 10px;
-      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-    }
-    h2 {
-      color: #1f2937;
-    }
-    ul {
-      padding-left: 1.5rem;
-    }
-    /* New section for photo */
-    .founder-photo {
-      text-align: center;
-      margin-top: 2rem;
-    }
-    .founder-photo img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 10px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-    }
-    .founder-photo p {
-      margin-top: 0.5rem;
-      font-style: italic;
-      color: #555;
-    }
-  </style>
 </head>
 <body>
-
-  <header>
-    <div class="logo-left">
-      <img src="mylogo2.png?v=2" alt="Channon Risk Intelligence Logo" title="Channon Risk Intelligence">
-    </div>
-    <div class="site-title">
-      <h1>Channon Risk Intelligence</h1>
-      <p>Online Safety and Ethical Risk Intelligence</p>
-    </div>
-  </header>
-
-  <nav class="main-nav">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html" class="active">About</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead wrap">
+  <a class="brand" href="index.html">
+    <img src="mylogo2.png" alt="" width="48" height="48">
+    <span>Channon Risk Intelligence</span>
+  </a>
+  <nav aria-label="Main navigation">
+    <a href="services.html">Services</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="contact.html" class="button">Get in touch</a>
   </nav>
-
-  <section>
-    <h2>About Channon Risk Intelligence</h2>
+</header>
+<main id="main" class="wrap inner-page">
+  <h1>About CRI</h1>
+  <section aria-label="The consultancy">
     <p><strong>Channon Risk Intelligence</strong> is an independent consultancy founded by <strong>Lydia Channon</strong>, an advanced researcher and practitioner in online safety, extremist content detection, and ethical AI development. Our mission is to bridge the gap between cutting-edge research and real-world impact — helping clients navigate the complexities of online harm, misinformation, and digital risk.</p>
     <p>With a unique background combining computer science and social science, we develop intelligent tools, ethical frameworks, and actionable insights to make digital spaces safer, smarter, and more accountable.</p>
   </section>
@@ -128,11 +37,10 @@
 
   <section>
     <h2>Meet the Founder</h2>
-    <p><strong>Lydia Channon</strong> is a researcher completing a PhD focused on identifying and predicting disguised hate speech and extremist rhetoric across social media platforms. Her work has been presented at major academic and policy-facing conferences, including:</p>
+    <p><strong>Dr Lydia Channon</strong> completed a PhD focused on identifying and predicting disguised hate speech and extremist rhetoric across social media platforms. Her work has been presented at major academic and policy-facing conferences, including:</p>
     <ul>
       <li><strong>TASM 2024</strong> – <em>Beyond Videos: Unearthing Transphobic Communities on YouTube</em></li>
       <li><strong>BISA 2023</strong> – <em>Automating Analytics for Monitoring Far-Right Out-Linking Activity</em></li>
-      <li><strong>UKAIRS 2025</strong> – <em>Mainstreamed Hate and the Ethics of AI Moderation</em> (forthcoming)</li>
     </ul>
     <p>She collaborates with counter-extremism organisations, NGOs, and tech stakeholders to turn complex research into accessible and effective tools.</p>
   </section>
@@ -147,7 +55,14 @@
     <img src="lydia.jpg" alt="Lydia Channon, Founder of Channon Risk Intelligence">
     <p>Lydia Channon – Founder of Channon Risk Intelligence</p>
   </section>
-
+  <section id="research">
+    <h2>Gradient of Hostility Framework</h2>
+    <p>Developed by Dr Lydia Channon, the framework describes five levels of online hostility: neutral, microaggression, ambiguous, veiled hate speech and overt hate speech. It helps researchers and practitioners examine language whose meaning depends on context or is deliberately disguised.</p>
+  </section>
+</main>
+<footer class="wrap site-footer">
+  <span>Channon Risk Intelligence</span>
+  <a href="mailto:info@channonriskintel.com">info@channonriskintel.com</a>
+</footer>
 </body>
 </html>
-
