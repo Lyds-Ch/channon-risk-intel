@@ -8,28 +8,22 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-  <header>
-    <div class="logo-left">
-      <img src="mylogo2.png?v=2" alt="Channon Risk Intelligence Logo" title="Channon Risk Intelligence">
-    </div>
-    <div class="site-title">
-      <h1>Channon Risk Intelligence</h1>
-      <p>Online Safety and Ethical Risk Intelligence</p>
-    </div>
-  </header>
-
-  <nav class="main-nav">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="services.html" class="active">Services</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead wrap">
+  <a class="brand" href="index.html">
+    <img src="mylogo2.png" alt="" width="48" height="48">
+    <span>Channon Risk Intelligence</span>
+  </a>
+  <nav aria-label="Main navigation">
+    <a href="services.html" aria-current="page">Services</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="button">Get in touch</a>
   </nav>
-
-  <section>
-    <h2>1. Online Safety Education & Workshops</h2>
+</header>
+<main id="main" class="wrap inner-page">
+  <h1>Services</h1>
+  <section id="workshops">
+    <h2>Online safety workshops</h2>
     <p>We deliver tailored workshops and public talks to help individuals, families, and organisations better understand how to stay safe online.</p>
     <ul>
       <li>Understanding the risks of online content (hate speech, misinformation, grooming, etc.)</li>
@@ -40,8 +34,8 @@
     <p>Delivered in schools, community settings, and corporate training environments.</p>
   </section>
 
-  <section>
-    <h2>2. AI-Powered Moderation Tools & Classifier Development</h2>
+  <section id="moderation">
+    <h2>AI moderation &amp; classifiers</h2>
     <p>We develop custom content classifiers using NLP and machine learning to detect:</p>
     <ul>
       <li>Hate speech and coded language</li>
@@ -51,8 +45,8 @@
     <p>Our tools are designed with ethical safeguards and can be tailored for researchers, NGOs, and moderation teams.</p>
   </section>
 
-  <section>
-    <h2>3. Custom Monitoring Dashboards & Data Tools</h2>
+  <section id="monitoring">
+    <h2>Monitoring dashboards</h2>
     <p>We build backend solutions for:</p>
     <ul>
       <li>Scraping and analysing public social media content (e.g., YouTube, X/Twitter)</li>
@@ -62,8 +56,8 @@
     </ul>
   </section>
 
-  <section>
-    <h2>4. Risk Intelligence & Strategic Advisory</h2>
+  <section id="advisory">
+    <h2>Risk intelligence &amp; advisory</h2>
     <p>We work with clients to understand emerging online threats and platform risks by offering:</p>
     <ul>
       <li>Research-backed risk assessments and strategic reports</li>
@@ -72,7 +66,10 @@
       <li>Support for CVE (Countering Violent Extremism) and online harms teams</li>
     </ul>
   </section>
-
+</main>
+<footer class="wrap site-footer">
+  <span>Channon Risk Intelligence</span>
+  <a href="mailto:info@channonriskintel.com">info@channonriskintel.com</a>
+</footer>
 </body>
 </html>
-
